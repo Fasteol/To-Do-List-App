@@ -1,0 +1,151 @@
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');     
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f4f5f7;
+    font-family: "Ubuntu", sans-serif;
+    color: #2b2b2b; 
+}
+
+.container {
+    width: 100%;
+    max-width: 520px;
+    background-color: #ffffff;
+    padding: 40px 30px;
+    border-radius: 16px; 
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04); 
+}
+
+h1 {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: #1a1a1a;
+}
+
+.container > p {
+    font-size: 15px;
+    color: #6b7280;
+    margin-bottom: 30px;
+}
+
+.input-container {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+input {
+    flex: 1;
+    padding: 14px 16px;
+    font-size: 15px;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    background-color: #f9fafb;
+    transition: all 0.3s ease;
+    font-family: inherit;
+}
+
+input:focus {
+    outline: none;
+    border-color: #4b5563;
+    background-color: #ffffff;
+    box-shadow: 0 0 0 3px rgba(75, 85, 99, 0.1);
+}
+
+button#add {
+    padding: 0 22px;
+    font-size: 24px;
+    font-weight: 500;
+    background-color: #1a1a1a;
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+button#add:hover {
+    background-color: #333333;
+}
+
+button#add:active {
+    transform: scale(0.95);
+}
+
+.card {
+    background-color: #ffffff;
+    border: 1px solid #f3f4f6;
+    border-radius: 12px;
+    padding: 16px 20px;
+    margin-bottom: 12px; 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+}
+
+.title {
+    font-size: 16px;
+    font-weight: 500;
+    color: #1f2937;
+    margin-bottom: 6px;
+}
+
+.tanggal {
+    font-size: 13px;
+    color: #9ca3af;
+}
+
+.action {
+    display: flex;
+    gap: 8px;
+}
+
+.action button {
+    padding: 8px 14px;
+    font-size: 13px;
+    border: none;
+    border-radius: 8px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.edit {
+    background-color: #f3f4f6;
+    color: #4b5563;
+}
+
+.edit:hover {
+    background-color: #e5e7eb;
+    color: #1f2937;
+}
+
+.delete {
+    background-color: #fee2e2;
+    color: #ef4444;
+}
+
+.delete:hover {
+    background-color: #fecaca;
+    color: #dc2626;
+}
